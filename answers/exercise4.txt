@@ -1,0 +1,25 @@
+-> apt install -y curl
+...
+
+-> curl -sL https://deb.nodesource.com/setup_24.x | bash
+2026-12-22 04:24:44 - Installing pre-requisites
+Hit:1 http://archive.ubuntu.com/ubuntu resolute InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:3 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu resolute-backports InRelease
+26 packages can be upgraded. Run 'apt list --upgradable' to see them.
+...
+25 packages can be upgraded. Run 'apt list --upgradable' to see them.
+2026-12-22 04:24:53 - Repository configured successfully.
+2026-12-22 04:24:53 - To install Node.js, run: apt install nodejs -y
+2026-12-22 04:24:53 - You can use N|solid Runtime as a node.js alternative
+2026-12-22 04:24:53 - To install N|solid Runtime, run: apt install nsolid -y
+
+-> apt install -y nodejs
+...
+
+-> node /usr/src/app/index.js
+Hello World
+
+-> exit
+exit
